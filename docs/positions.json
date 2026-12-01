@@ -2538,5 +2538,33 @@
     "adds": [],
     "status": "open",
     "createdAt": 1795802875953
+  },
+  {
+    "ticker": "CGON",
+    "file": "CGON",
+    "name": "CG Oncology, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-11-30",
+    "entryPrice": 89,
+    "initialStop": 67.6,
+    "r0": 21.400000000000006,
+    "shares": 2,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796114997167
+  },
+  {
+    "ticker": "ENOV",
+    "file": "ENOV",
+    "name": "Enovis Corporation",
+    "major": "医疗健康",
+    "entryDate": "2026-11-30",
+    "entryPrice": 28.93,
+    "initialStop": 23.62,
+    "r0": 5.309999999999999,
+    "shares": 8,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796115015380
   }
 ]
