@@ -2566,5 +2566,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1796115015380
+  },
+  {
+    "ticker": "EL",
+    "file": "EL",
+    "name": "Estee Lauder Companies, Inc. (T",
+    "major": "消费",
+    "entryDate": "2026-12-01",
+    "entryPrice": 114.78,
+    "initialStop": 98.21,
+    "r0": 16.570000000000007,
+    "shares": 2,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796147165124
   }
 ]
