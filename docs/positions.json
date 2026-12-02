@@ -2594,5 +2594,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1796165306820
+  },
+  {
+    "ticker": "COGT",
+    "file": "COGT",
+    "name": "Cogent Biosciences, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-02",
+    "entryPrice": 38.8,
+    "initialStop": 29.94,
+    "r0": 8.859999999999996,
+    "shares": 5,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796212869191
   }
 ]
