@@ -2299,7 +2299,13 @@
     "initialStop": 21.7,
     "r0": 7.940000000000001,
     "shares": 6,
-    "adds": [],
+    "adds": [
+      {
+        "date": "2026-12-03",
+        "price": 43.02,
+        "shares": 2
+      }
+    ],
     "status": "open",
     "createdAt": 1793199264036
   },
@@ -2608,5 +2614,61 @@
     "adds": [],
     "status": "open",
     "createdAt": 1796212869191
+  },
+  {
+    "ticker": "STOK",
+    "file": "STOK",
+    "name": "Stoke Therapeutics, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-02",
+    "entryPrice": 37.79,
+    "initialStop": 31.55,
+    "r0": 6.239999999999998,
+    "shares": 7,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796290036375
+  },
+  {
+    "ticker": "CHYM",
+    "file": "CHYM",
+    "name": "Chime Financial, Inc.",
+    "major": "金融地产",
+    "entryDate": "2026-12-03",
+    "entryPrice": 34.6,
+    "initialStop": 29.54,
+    "r0": 5.060000000000002,
+    "shares": 9,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796310473614
+  },
+  {
+    "ticker": "IMVT",
+    "file": "IMVT",
+    "name": "Immunovant, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-03",
+    "entryPrice": 38.7,
+    "initialStop": 32.58,
+    "r0": 6.1200000000000045,
+    "shares": 7,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796310495752
+  },
+  {
+    "ticker": "SIBN",
+    "file": "SIBN",
+    "name": "SI-BONE, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-03",
+    "entryPrice": 25.9,
+    "initialStop": 21.95,
+    "r0": 3.9499999999999993,
+    "shares": 12,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796310518048
   }
 ]
