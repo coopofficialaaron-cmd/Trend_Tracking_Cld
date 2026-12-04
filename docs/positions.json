@@ -2670,5 +2670,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1796310518048
+  },
+  {
+    "ticker": "SMMT",
+    "file": "SMMT",
+    "name": "Summit Therapeutics Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-04",
+    "entryPrice": 27.69,
+    "initialStop": 19.11,
+    "r0": 8.580000000000002,
+    "shares": 5,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796383223156
   }
 ]
