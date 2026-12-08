@@ -2684,5 +2684,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1796383223156
+  },
+  {
+    "ticker": "REPL",
+    "file": "REPL",
+    "name": "Replimune Group, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-08",
+    "entryPrice": 26.9,
+    "initialStop": 22.02,
+    "r0": 4.879999999999999,
+    "shares": 10,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1796740684179
   }
 ]
