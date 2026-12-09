@@ -2612,8 +2612,14 @@
     "r0": 8.859999999999996,
     "shares": 5,
     "adds": [],
-    "status": "open",
-    "createdAt": 1796212869191
+    "status": "closed",
+    "createdAt": 1796212869191,
+    "exit": {
+      "date": "2026-12-09",
+      "price": 26.4,
+      "stop": 32.0065,
+      "triggerDate": "2026-12-08"
+    }
   },
   {
     "ticker": "STOK",
