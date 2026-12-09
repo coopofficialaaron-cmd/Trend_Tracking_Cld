@@ -13,10 +13,10 @@ APLD,NASDAQ,DTCR,数据中心,数据中心
 ARM,NASDAQ,SOXX,半导体,半导体
 ARQQ,NASDAQ,SOXX,半导体,半导体
 ASX,NYSE,SOXX,半导体,半导体
-AVT,NASDAQ,XLK,科技硬件,电子元器
+AVT,NASDAQ,XLK,科技硬件,电子元件
 AXTI,NASDAQ,SOXX,半导体,半导体
 BB,NYSE,IGV,软件,软件
-BDC,NYSE,XLK,科技硬件,网络基础
+BDC,NYSE,XLK,科技硬件,通讯设备
 BELFB,NASDAQ,XLK,科技硬件,电子元件
 BHE,NYSE,XLK,科技硬件,解决方案
 CAMT,NASDAQ,SOXX,半导体,半导体
@@ -32,10 +32,10 @@ CRDO,NASDAQ,SOXX,半导体,半导体
 CRUS,NASDAQ,SOXX,半导体,半导体
 CRWD,NASDAQ,IGV,软件,软件
 CRWV,NASDAQ,DTCR,数据中心,数据中心
-CSCO,NASDAQ,XLK,科技硬件,通讯
+CSCO,NASDAQ,XLK,科技硬件,通讯设备
 DBD,NYSE,XLK,科技硬件,硬件
 DELL,NYSE,XLK,科技硬件,硬件
-EXTR,NASDAQ,XLK,科技硬件,网络
+EXTR,NASDAQ,XLK,科技硬件,通讯设备
 FLEX,NASDAQ,XLK,科技硬件,电子元件
 FN,NYSE,XLK,科技硬件,光通信
 FORM,NASDAQ,SOXX,半导体,半导体材料
@@ -94,7 +94,6 @@ SNX,NYSE,XLK,科技硬件,IT
 ST,NYSE,XLK,科技硬件,科技仪器
 STM,NYSE,SOXX,半导体,半导体
 STX,NASDAQ,XLK,科技硬件,存储硬件
-SYNA,NASDAQ,SOXX,半导体,半导体
 TEL,NYSE,XLK,科技硬件,电子元件
 TEM,NASDAQ,IGV,软件,AI医疗
 TSEM,NASDAQ,SOXX,半导体,半导体
@@ -142,7 +141,7 @@ BP,NYSE,XLE,油气,综合油气
 BTU,NYSE,XLE,油气,煤矿
 BWLP,NYSE,SEA,航运,海运
 CHRD,NASDAQ,XLE,油气,油气勘探开发
-CLMT,NASDAQ,XLE,油气,燃料油
+CLMT,NASDAQ,XLE,油气,炼油
 CMBT,NYSE,SEA,航运,海运
 CNQ,NYSE,XLE,油气,油气勘探开发
 COP,NYSE,XLE,油气,油气勘探开发
@@ -211,7 +210,7 @@ WES,NYSE,AMLP,油气,油气中游
 WMB,NYSE,AMLP,油气,油气中游
 XOM,NYSE,XLE,油气,综合油气
 YPF,NYSE,XLE,油气,综合油气
-BKH,NYSE,XLU,公用电力,天然气/电力
+HZN,NYSE,XLU,公用电力,电力
 BWXT,NYSE,ITA,航空国防,航空航天国防
 CCJ,NYSE,URA,矿业,铀
 CEG,NASDAQ,XLU,公用电力,核电
@@ -230,7 +229,6 @@ GEV,NYSE,GRID,公用电力,电气设备
 MWH,NASDAQ,TAN,公用电力,太阳能
 NI,NYSE,XLU,公用电力,天然气/电力
 NJR,NYSE,XLU,公用电力,天然气
-NWE,NASDAQ,XLU,公用电力,天然气/电力
 NXT,NASDAQ,TAN,公用电力,太阳能
 OGE,NYSE,XLU,公用电力,电力
 OKLO,NYSE,NLR,公用电力,核能
@@ -274,7 +272,7 @@ UEC,NYSEAMERICAN,URA,矿业,铀
 UUUU,NYSEAMERICAN,URA,矿业,铀
 VALE,NYSE,XME,矿业,铁矿
 WPM,NYSE,GDX,矿业,金
-ANDG,NYSE,XLF,金融地产,个性化服务
+ANDG,NYSE,XLY,消费,消费服务
 BBVA,NYSE,XLF,金融地产,银行
 MRX,NASDAQ,XLF,金融地产,资本市场
 XP,NASDAQ,XLF,金融地产,资本市场
@@ -289,7 +287,7 @@ BCPC,NASDAQ,XLB,基础材料,化工
 CAT,NYSE,XLI,工业,工业机械
 CENX,NASDAQ,XLB,基础材料,铝
 CF,NYSE,MOO,基础材料,化肥
-CGNX,NASDAQ,XLI,工业,工业设备
+CGNX,NASDAQ,XLI,工业,工业机械
 CLF,NYSE,XLB,基础材料,钢铁
 CSTM,NYSE,XLB,基础材料,铝加工
 CSX,NASDAQ,IYT,工业,铁路/联运
@@ -304,7 +302,7 @@ ETN,NYSE,XLI,工业,工业机械
 FLR,NYSE,XLI,工业,建筑
 FLS,NYSE,XLI,工业,工业机械
 FPS,NYSE,XLI,工业,电气设备
-FUL,NYSE,XLB,基础材料,材料
+FUL,NYSE,XLB,基础材料,化工
 HUN,NYSE,XLB,基础材料,化工
 HWKN,NASDAQ,XLB,基础材料,化工
 KALU,NASDAQ,XLB,基础材料,铝加工
@@ -334,7 +332,7 @@ ABVX,NASDAQ,XLV,医疗健康,生物技术
 AHR,NYSE,XLRE,金融地产,医疗地产
 BBIO,NASDAQ,XBI,医疗健康,生物科技
 BNTX,NASDAQ,XBI,医疗健康,生物技术
-BTSG,NASDAQ,XLV,医疗健康,医疗健康
+BTSG,NASDAQ,XLV,医疗健康,医疗服务
 CELC,NASDAQ,XBI,医疗健康,生物技术
 CGON,NASDAQ,XLV,医疗健康,生物技术
 DGX,NYSE,XLV,医疗健康,诊断检测
@@ -373,7 +371,7 @@ NRG,NYSE,XLU,公用电力,电力
 NVDA,NASDAQ,SOXX,半导体,半导体
 PLTR,NASDAQ,IGV,软件,软件
 RCL,NYSE,XLY,消费,旅游
-SNDK,NASDAQ,SOXX,半导体,存储硬件
+SNDK,NASDAQ,SOXX,半导体,半导体
 SPOT,NYSE,XLC,通讯服务,流媒体娱乐
 UBER,NYSE,IYT,工业,铁路/联运
 VST,NYSE,XLU,公用电力,电力
@@ -428,7 +426,7 @@ CORT,NASDAQ,XBI,医疗健康,生物制药
 LRCX,NASDAQ,SOXX,半导体,半导体设备
 AVTR,NYSE,XLV,医疗健康,生命科学工具
 GEHC,NASDAQ,IHI,医疗健康,医疗器械
-AR,NYSE,XLE,油气,油气勘探生产
+AR,NYSE,XLE,油气,油气勘探开发
 EQIX,NASDAQ,DTCR,数据中心,数据中心
 SONY,NYSE,XLY,消费,消费电子
 NYT,NYSE,XLC,通讯服务,媒体出版
@@ -451,7 +449,7 @@ AMT,NYSE,XLRE,金融地产,通信铁塔
 SPG,NYSE,XLRE,金融地产,零售地产
 HD,NYSE,XLY,消费,家居零售
 MCD,NYSE,XLY,消费,餐饮
-NKE,NYSE,XLY,消费,运动服饰
+NKE,NYSE,XLY,消费,服饰鞋类
 TJX,NYSE,XLY,消费,折扣零售
 SBUX,NASDAQ,XLY,消费,餐饮
 BKNG,NASDAQ,XLY,消费,在线旅游
@@ -474,7 +472,7 @@ RNG,NYSE,IGV,软件,软件
 FERG,NYSE,XLI,工业,工业分销
 FAST,NASDAQ,XLI,工业,工业分销
 SUNB,NYSE,XLI,工业,设备租赁
-APG,NYSE,XLI,工业,工业服务
+APG,NYSE,XLI,工业,商业服务
 CROX,NASDAQ,XLY,消费,服饰鞋类
 BHP,NYSE,XME,矿业,金属采矿
 AMGN,NASDAQ,XLV,医疗健康,制药
@@ -482,7 +480,7 @@ SWK,NYSE,XLI,工业,工业机械
 MT,NYSE,XLB,基础材料,钢铁
 WTTR,NYSE,XLE,油气,油气设备服务
 FOXA,NASDAQ,XLC,通讯服务,影视娱乐
-SHOP,NYSE,IGV,软件,电商软件
+SHOP,NYSE,IGV,软件,软件
 APP,NASDAQ,IGV,软件,广告技术
 NET,NYSE,IGV,软件,网络安全
 SITM,NASDAQ,SOXX,半导体,半导体
@@ -535,10 +533,10 @@ NHC,NYSE,XLV,医疗健康,医疗服务
 HTFL,NASDAQ,XLV,医疗健康,医疗科技
 LQDA,NASDAQ,XBI,医疗健康,生物制药
 GMAB,NASDAQ,XBI,医疗健康,生物制药
-ARMK,NYSE,XLY,消费,餐饮服务
+ARMK,NYSE,XLY,消费,餐饮
 SHAZ,NASDAQ,DTCR,数据中心,数据中心
 GE,NYSE,ITA,航空国防,航空航天国防
-MMM,NYSE,XLI,工业,工业制造
+MMM,NYSE,XLI,工业,工业机械
 BMY,NYSE,XLV,医疗健康,制药
 CRL,NYSE,XLV,医疗健康,CRO
 QSR,NYSE,XLY,消费,餐饮
@@ -590,7 +588,6 @@ MGA,NYSE,XLY,消费,汽车零部件
 TGT,NYSE,XLP,消费,消费必需品
 PAY,NYSE,IGV,软件,软件
 MANH,NASDAQ,IGV,软件,软件
-BRZE,NASDAQ,IGV,软件,软件
 FIVN,NASDAQ,IGV,软件,软件
 GM,NYSE,XLY,消费,汽车
 EXPE,NASDAQ,XLY,消费,在线旅游
@@ -663,7 +660,7 @@ OMC,NYSE,XLC,通讯服务,广告传媒
 FNV,NYSE,GDX,矿业,金
 VIST,NYSE,XLE,油气,油气勘探开发
 SMTC,NASDAQ,SOXX,半导体,半导体
-ARW,NYSE,XLK,科技硬件,电子元器
+ARW,NYSE,XLK,科技硬件,电子元件
 HSBC,NYSE,XLF,金融地产,银行
 SLF,NYSE,XLF,金融地产,保险
 STT,NYSE,XLF,金融地产,资本市场
@@ -672,10 +669,10 @@ MDT,NYSE,IHI,医疗健康,医疗器械
 RVTY,NYSE,XLV,医疗健康,生命科学工具
 SRRK,NASDAQ,XBI,医疗健康,生物制药
 JCI,NYSE,XLI,工业,暖通楼宇
-CXW,NYSE,XLI,工业,工业服务
+CXW,NYSE,XLI,工业,商业服务
 NOV,NYSE,XLE,油气,油气设备服务
 EAT,NYSE,XLY,消费,餐饮
-BBY,NYSE,XLY,消费,电子零售
+BBY,NYSE,XLY,消费,专业零售
 NDSN,NASDAQ,XLI,工业,工业机械
 SWKS,NASDAQ,SOXX,半导体,半导体
 BRK.B,NYSE,XLF,金融地产,多元金融
@@ -829,7 +826,6 @@ VIR,NASDAQ,XBI,医疗健康,生物制药
 NVAX,NASDAQ,XBI,医疗健康,生物制药
 SYRE,NASDAQ,XBI,医疗健康,生物制药
 MTSI,NASDAQ,SOXX,半导体,半导体
-PTC,NASDAQ,IGV,软件,软件
 PCTY,NASDAQ,IGV,软件,软件
 AMPL,NASDAQ,IGV,软件,软件
 PRCH,NASDAQ,IGV,软件,软件
@@ -956,7 +952,6 @@ ASO,NASDAQ,XLY,消费,专业零售
 ARHS,NASDAQ,XLY,消费,家居零售
 ABG,NYSE,XLY,消费,汽车零售
 YOU,NYSE,XLY,消费,消费服务
-BILL,NYSE,IGV,软件,软件
 VIA,NYSE,IGV,软件,软件
 ITRI,NASDAQ,GRID,公用电力,电气设备
 BETA,NYSE,ITA,航空国防,航空航天国防
@@ -1046,7 +1041,6 @@ LPX,NYSE,XLB,基础材料,林产品
 COKE,NASDAQ,XLP,消费,消费必需品
 ALGN,NASDAQ,IHI,医疗健康,医疗器械
 PRVA,NASDAQ,XLV,医疗健康,医疗服务
-INSM,NASDAQ,XBI,医疗健康,生物制药
 MIRM,NASDAQ,XBI,医疗健康,生物制药
 COGT,NASDAQ,XBI,医疗健康,生物制药
 DNTH,NASDAQ,XBI,医疗健康,生物制药
