@@ -2704,5 +2704,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1796740684179
+  },
+  {
+    "ticker": "RBLX",
+    "file": "RBLX",
+    "name": "Roblox Corporation",
+    "major": "通讯服务",
+    "entryDate": "2026-12-14",
+    "entryPrice": 71.29,
+    "initialStop": 55.72,
+    "r0": 15.570000000000007,
+    "shares": 3,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797266564268
   }
 ]
