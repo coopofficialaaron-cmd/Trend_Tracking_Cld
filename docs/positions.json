@@ -2458,8 +2458,14 @@
     "r0": 3.969999999999999,
     "shares": 11,
     "adds": [],
-    "status": "open",
-    "createdAt": 1794925059301
+    "status": "closed",
+    "createdAt": 1794925059301,
+    "exit": {
+      "date": "2026-12-15",
+      "price": 22.45,
+      "stop": 22.941,
+      "triggerDate": "2026-12-14"
+    }
   },
   {
     "ticker": "ENR",
