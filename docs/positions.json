@@ -2076,6 +2076,11 @@
         "date": "2026-11-10",
         "price": 16,
         "shares": 7
+      },
+      {
+        "date": "2026-12-16",
+        "price": 20.35,
+        "shares": 30
       }
     ],
     "status": "open",
