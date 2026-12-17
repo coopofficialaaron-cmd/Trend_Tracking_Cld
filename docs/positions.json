@@ -2729,5 +2729,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797266564268
+  },
+  {
+    "ticker": "DNTH",
+    "file": "DNTH",
+    "name": "Dianthus Therapeutics, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-17",
+    "entryPrice": 102.74,
+    "initialStop": 75.21,
+    "r0": 27.53,
+    "shares": 1,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797521138747
   }
 ]
