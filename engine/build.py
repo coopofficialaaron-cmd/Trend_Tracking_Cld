@@ -303,6 +303,56 @@ def meta(c, name):
             "benchmark": c.get("benchmark", ""), "risk": c["risk"], "breakout": c["breakout"]}
 
 
+def keep_newer_existing(stocks, market):
+    """倒退保护：本次抓到的数据如果比仓库里已有的更旧（或干脆没抓到），
+    就沿用已有数据，不覆盖。
+
+    起因（2026-12-16）：上午改 config.csv 触发重建，Yahoo 当时只返回到 12-14，
+    把前一晚已正确拿到的 12-15 数据整批覆盖回 12-14。抓取失败的股票原本还会被
+    当作"无数据"、连带删掉它的 stocks/*.json（持仓页的止损也跟着丢）。
+
+    规则（逐只股票、逐个对标独立判断）：
+      - 旧数据最新日期 > 新数据最新日期（含新数据为空）→ 保留旧的 rows + summary
+      - 日期相同或新数据更新 → 正常用新数据
+    名称/板块/对标等元信息始终取当前 config；被沿用的只有行情与指标。
+    返回 (沿用旧数据的股票说明列表, 沿用旧数据的对标列表)。"""
+    try:
+        with open(INDEX_OUT, encoding="utf-8") as f:
+            old = json.load(f)
+    except Exception:
+        return [], []                      # 首次运行 / 旧 index 不可读：无从比较
+    old_sum = {s.get("ticker"): (s.get("summary") or {}) for s in old.get("stocks", [])}
+    old_mkt = old.get("market") or {}
+
+    kept = []
+    for s in stocks:
+        t = s["ticker"]
+        new_last = s["rows"][-1]["date"] if s.get("rows") else ""
+        osum = old_sum.get(t) or {}
+        odate = osum.get("date") or ""
+        if not odate or odate <= new_last:
+            continue
+        try:
+            with open(os.path.join(STOCK_DIR, safe_name(t) + ".json"), encoding="utf-8") as f:
+                orows = json.load(f).get("rows") or []
+        except Exception:
+            continue                       # 旧文件缺失/损坏：不冒险，照常用新数据
+        if not orows or orows[-1].get("date") != odate:
+            continue                       # 旧 index 与旧文件对不上：不信任旧数据
+        s["rows"], s["summary"] = orows, osum
+        s.pop("error", None)
+        DATA_GAPS.pop(t, None)             # 缺口报告针对的是被丢弃的新数据，不再适用
+        kept.append(f"{t}({new_last or '无数据'}→沿用{odate})")
+
+    kept_b = []
+    for b in list(market):
+        m, om = market[b], old_mkt.get(b)
+        if om and om.get("date") and (not m or om["date"] > (m.get("date") or "")):
+            market[b] = om
+            kept_b.append(b)
+    return kept, kept_b
+
+
 def main():
     use_seed = "--seed" in sys.argv
     cfg = read_config()
@@ -458,6 +508,13 @@ def main():
         sys.stderr.write("[keep] no data fetched this run; existing files left unchanged\n")
         return
 
+    # 倒退保护：必须在写任何文件之前做（要读的正是上一次的 index.json 和 stocks/*.json）
+    kept_old, kept_bench = ([], []) if use_seed else keep_newer_existing(stocks, market)
+    if kept_old or kept_bench:
+        sys.stderr.write(
+            f"[guard] 本次抓到的数据比已有的旧，沿用旧数据：{len(kept_old)} 只股票、"
+            f"{len(kept_bench)} 个对标\n")
+
     os.makedirs(STOCK_DIR, exist_ok=True)
     gen = datetime.now(timezone.utc).isoformat(timespec="seconds")
     src = "seed" if use_seed else "yahoo/stooq"
@@ -505,6 +562,13 @@ def main():
     enter = sum(1 for s in stocks if s.get("summary", {}).get("signal") == "Enter")
     print(f"wrote {INDEX_OUT} + {len(keep)} stock files: "
           f"{have}/{len(stocks)} with data, {enter} ENTER, source={src}")
+
+    if kept_old or kept_bench:
+        print(f"!! GUARD: 数据源返回的数据比已有的旧，已沿用旧数据未覆盖 -> "
+              f"{len(kept_old)} 只股票, 对标 {', '.join(kept_bench) or '无'}; 例: "
+              + ", ".join(kept_old[:8]))
+    else:
+        print("guard: none (无倒退)")
 
     # 对标健康度汇总：放在最后一行，Actions 日志里最显眼
     if DATA_GAPS:
