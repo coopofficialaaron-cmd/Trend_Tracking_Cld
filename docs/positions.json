@@ -2757,5 +2757,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797523775499
+  },
+  {
+    "ticker": "SEPN",
+    "file": "SEPN",
+    "name": "Septerna, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-17",
+    "entryPrice": 52.97,
+    "initialStop": 41.79,
+    "r0": 11.18,
+    "shares": 4,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797550093622
   }
 ]
