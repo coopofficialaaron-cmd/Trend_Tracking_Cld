@@ -2743,5 +2743,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797521138747
+  },
+  {
+    "ticker": "AMLX",
+    "file": "AMLX",
+    "name": "Amylyx Pharmaceuticals, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-17",
+    "entryPrice": 34.11,
+    "initialStop": 26.62,
+    "r0": 7.489999999999998,
+    "shares": 6,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797523775499
   }
 ]
