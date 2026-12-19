@@ -2771,5 +2771,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797550093622
+  },
+  {
+    "ticker": "ALKS",
+    "file": "ALKS",
+    "name": "Alkermes plc",
+    "major": "医疗健康",
+    "entryDate": "2026-12-18",
+    "entryPrice": 68.57,
+    "initialStop": 59.17,
+    "r0": 9.399999999999991,
+    "shares": 4,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797642584873
   }
 ]
