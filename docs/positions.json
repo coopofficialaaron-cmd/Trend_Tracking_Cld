@@ -2497,8 +2497,14 @@
     "r0": 5.759999999999998,
     "shares": 8,
     "adds": [],
-    "status": "open",
-    "createdAt": 1795624419288
+    "status": "closed",
+    "createdAt": 1795624419288,
+    "exit": {
+      "date": "2026-12-21",
+      "price": 41.75,
+      "stop": 41.8877,
+      "triggerDate": "2026-12-18"
+    }
   },
   {
     "ticker": "AXGN",
@@ -2785,5 +2791,33 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797642584873
+  },
+  {
+    "ticker": "LFST",
+    "file": "LFST",
+    "name": "LifeStance Health Group, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-21",
+    "entryPrice": 14.66,
+    "initialStop": 13.03,
+    "r0": 1.6300000000000008,
+    "shares": 19,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797897954857
+  },
+  {
+    "ticker": "RLAY",
+    "file": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-21",
+    "entryPrice": 24.8,
+    "initialStop": 20.62,
+    "r0": 4.18,
+    "shares": 8,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797897976082
   }
 ]
