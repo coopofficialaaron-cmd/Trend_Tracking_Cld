@@ -2819,5 +2819,33 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797897976082
+  },
+  {
+    "ticker": "CVNA",
+    "file": "CVNA",
+    "name": "Carvana Co.",
+    "major": "消费",
+    "entryDate": "2026-12-22",
+    "entryPrice": 81,
+    "initialStop": 68.23,
+    "r0": 12.769999999999996,
+    "shares": 3,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797929297856
+  },
+  {
+    "ticker": "MRCY",
+    "file": "MRCY",
+    "name": "Mercury Systems Inc",
+    "major": "航空国防",
+    "entryDate": "2026-12-22",
+    "entryPrice": 92.89,
+    "initialStop": 77.22,
+    "r0": 15.670000000000002,
+    "shares": 3,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797929315432
   }
 ]
