@@ -2929,5 +2929,33 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797985054785
+  },
+  {
+    "ticker": "CHWY",
+    "file": "CHWY",
+    "name": "Chewy, Inc.",
+    "major": "消费",
+    "entryDate": "2026-12-22",
+    "entryPrice": 28.09,
+    "initialStop": 22.65,
+    "r0": 5.440000000000001,
+    "shares": 9,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797985229756
+  },
+  {
+    "ticker": "COAG",
+    "file": "COAG",
+    "name": "Hemab Therapeutics Holdings, In",
+    "major": "医疗健康",
+    "entryDate": "2026-12-22",
+    "entryPrice": 50.39,
+    "initialStop": 38.27,
+    "r0": 12.119999999999997,
+    "shares": 3,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797985256999
   }
 ]
