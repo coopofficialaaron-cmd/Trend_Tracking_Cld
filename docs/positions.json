@@ -2017,7 +2017,13 @@
     "initialStop": 7.18,
     "r0": 2.0999999999999996,
     "shares": 23,
-    "adds": [],
+    "adds": [
+      {
+        "date": "2026-12-22",
+        "price": 13.11,
+        "shares": 2
+      }
+    ],
     "status": "open",
     "createdAt": 1790978150935
   },
@@ -2601,8 +2607,14 @@
     "r0": 16.570000000000007,
     "shares": 2,
     "adds": [],
-    "status": "open",
-    "createdAt": 1796147165124
+    "status": "closed",
+    "createdAt": 1796147165124,
+    "exit": {
+      "date": "2026-12-22",
+      "price": 103.39,
+      "stop": 104.5255,
+      "triggerDate": "2026-12-21"
+    }
   },
   {
     "ticker": "AZTA",
@@ -2847,5 +2859,75 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797929315432
+  },
+  {
+    "ticker": "RPD",
+    "file": "RPD",
+    "name": "Rapid7, Inc.",
+    "major": "软件",
+    "entryDate": "2026-12-22",
+    "entryPrice": 20.5,
+    "initialStop": 15.1,
+    "r0": 5.4,
+    "shares": 8,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797984920407
+  },
+  {
+    "ticker": "FEIM",
+    "file": "FEIM",
+    "name": "Frequency Electronics, Inc.",
+    "major": "航空国防",
+    "entryDate": "2026-12-22",
+    "entryPrice": 103.22,
+    "initialStop": 80.93,
+    "r0": 22.289999999999992,
+    "shares": 2,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797984953857
+  },
+  {
+    "ticker": "LFTO",
+    "file": "LFTO",
+    "name": "Liftoff Mobile, Inc.",
+    "major": "软件",
+    "entryDate": "2026-12-22",
+    "entryPrice": 34.6,
+    "initialStop": 27.51,
+    "r0": 7.09,
+    "shares": 6,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797984969442
+  },
+  {
+    "ticker": "GRND",
+    "file": "GRND",
+    "name": "Grindr Inc.",
+    "major": "通讯服务",
+    "entryDate": "2026-12-22",
+    "entryPrice": 18.55,
+    "initialStop": 16.08,
+    "r0": 2.4700000000000024,
+    "shares": 17,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797984982744
+  },
+  {
+    "ticker": "PRCT",
+    "file": "PRCT",
+    "name": "PROCEPT BioRobotics Corporation",
+    "major": "医疗健康",
+    "entryDate": "2026-12-22",
+    "entryPrice": 30.06,
+    "initialStop": 25.06,
+    "r0": 5,
+    "shares": 8,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1797985054785
   }
 ]
