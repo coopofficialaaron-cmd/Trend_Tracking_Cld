@@ -2385,8 +2385,14 @@
     "r0": 17.009999999999998,
     "shares": 2,
     "adds": [],
-    "status": "open",
-    "createdAt": 1794312177797
+    "status": "closed",
+    "createdAt": 1794312177797,
+    "exit": {
+      "date": "2026-12-23",
+      "price": 45.43,
+      "stop": 46.088,
+      "triggerDate": "2026-12-22"
+    }
   },
   {
     "ticker": "KNSA",
