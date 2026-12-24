@@ -2585,8 +2585,14 @@
     "r0": 21.400000000000006,
     "shares": 2,
     "adds": [],
-    "status": "open",
-    "createdAt": 1796114997167
+    "status": "closed",
+    "createdAt": 1796114997167,
+    "exit": {
+      "date": "2026-12-24",
+      "price": 75.58,
+      "stop": 77.1062,
+      "triggerDate": "2026-12-23"
+    }
   },
   {
     "ticker": "ENOV",
@@ -2977,5 +2983,33 @@
     "adds": [],
     "status": "open",
     "createdAt": 1798113925981
+  },
+  {
+    "ticker": "DMRA",
+    "file": "DMRA",
+    "name": "Damora Therapeutics, Inc.",
+    "major": "医疗健康",
+    "entryDate": "2026-12-24",
+    "entryPrice": 34.42,
+    "initialStop": 25.57,
+    "r0": 8.850000000000001,
+    "shares": 5,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1798127026304
+  },
+  {
+    "ticker": "OLLI",
+    "file": "OLLI",
+    "name": "Ollie's Bargain Outlet Holdings",
+    "major": "消费",
+    "entryDate": "2026-12-24",
+    "entryPrice": 99.73,
+    "initialStop": 84.41,
+    "r0": 15.320000000000007,
+    "shares": 3,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1798127046199
   }
 ]
