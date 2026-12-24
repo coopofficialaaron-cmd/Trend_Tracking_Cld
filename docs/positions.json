@@ -2963,5 +2963,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1797985256999
+  },
+  {
+    "ticker": "ELMT",
+    "file": "ELMT",
+    "name": "The Elmet Group Co.",
+    "major": "航空国防",
+    "entryDate": "2026-12-24",
+    "entryPrice": 24.5,
+    "initialStop": 17.44,
+    "r0": 7.059999999999999,
+    "shares": 6,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1798113925981
   }
 ]
