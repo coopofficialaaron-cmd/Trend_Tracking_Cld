@@ -3011,5 +3011,47 @@
     "adds": [],
     "status": "open",
     "createdAt": 1798127046199
+  },
+  {
+    "ticker": "FTNT",
+    "file": "FTNT",
+    "name": "Fortinet, Inc.",
+    "major": "软件",
+    "entryDate": "2026-12-28",
+    "entryPrice": 202.46,
+    "initialStop": 168.48,
+    "r0": 33.98000000000002,
+    "shares": 1,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1798490568296
+  },
+  {
+    "ticker": "NTSK",
+    "file": "NTSK",
+    "name": "Netskope, Inc.",
+    "major": "软件",
+    "entryDate": "2026-12-28",
+    "entryPrice": 39.93,
+    "initialStop": 29.55,
+    "r0": 10.379999999999999,
+    "shares": 4,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1798490607556
+  },
+  {
+    "ticker": "NHP",
+    "file": "NHP",
+    "name": "National Healthcare Properties,",
+    "major": "金融地产",
+    "entryDate": "2026-12-28",
+    "entryPrice": 17.57,
+    "initialStop": 14.97,
+    "r0": 2.5999999999999996,
+    "shares": 18,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1798490650129
   }
 ]
