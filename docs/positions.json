@@ -2673,8 +2673,14 @@
     "r0": 6.239999999999998,
     "shares": 7,
     "adds": [],
-    "status": "open",
-    "createdAt": 1796290036375
+    "status": "closed",
+    "createdAt": 1796290036375,
+    "exit": {
+      "date": "2026-12-29",
+      "price": 32.65,
+      "stop": 32.8416,
+      "triggerDate": "2026-12-28"
+    }
   },
   {
     "ticker": "CHYM",
@@ -2729,8 +2735,14 @@
     "r0": 8.580000000000002,
     "shares": 5,
     "adds": [],
-    "status": "open",
-    "createdAt": 1796383223156
+    "status": "closed",
+    "createdAt": 1796383223156,
+    "exit": {
+      "date": "2026-12-29",
+      "price": 22.15,
+      "stop": 22.648,
+      "triggerDate": "2026-12-28"
+    }
   },
   {
     "ticker": "REPL",
