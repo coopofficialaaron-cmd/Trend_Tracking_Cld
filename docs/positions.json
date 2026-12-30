@@ -2693,8 +2693,14 @@
     "r0": 5.060000000000002,
     "shares": 9,
     "adds": [],
-    "status": "open",
-    "createdAt": 1796310473614
+    "status": "closed",
+    "createdAt": 1796310473614,
+    "exit": {
+      "date": "2026-12-30",
+      "price": 32.25,
+      "stop": 32.5466,
+      "triggerDate": "2026-12-29"
+    }
   },
   {
     "ticker": "IMVT",
