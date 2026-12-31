@@ -2317,8 +2317,14 @@
         "shares": 2
       }
     ],
-    "status": "open",
-    "createdAt": 1793199264036
+    "status": "closed",
+    "createdAt": 1793199264036,
+    "exit": {
+      "date": "2026-12-31",
+      "price": 33.88,
+      "stop": 35.1415,
+      "triggerDate": "2026-12-30"
+    }
   },
   {
     "ticker": "ABSI",
@@ -3085,5 +3091,19 @@
     "adds": [],
     "status": "open",
     "createdAt": 1798547976218
+  },
+  {
+    "ticker": "SAIL",
+    "file": "SAIL",
+    "name": "SailPoint, Inc.",
+    "major": "软件",
+    "entryDate": "2026-12-31",
+    "entryPrice": 29.22,
+    "initialStop": 22.5,
+    "r0": 6.719999999999999,
+    "shares": 7,
+    "adds": [],
+    "status": "open",
+    "createdAt": 1798730089805
   }
 ]
